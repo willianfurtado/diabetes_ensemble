@@ -1,12 +1,10 @@
 # Predição de Diabetes com Métodos de Ensemble: Bagging × Boosting
 
-Comparação de algoritmos de *ensemble* (bagging e boosting) na classificação de pré-diabetes e diabetes a partir de indicadores de saúde autorrelatados, usando o BRFSS 2015 do CDC. Trabalho desenvolvido para a disciplina **Redes Neurais** (IFMA, Campus Caxias).
-
-> **Aviso:** projeto acadêmico. Os modelos estimam risco a partir de respostas de questionário e **não** constituem ferramenta de diagnóstico clínico.
+Comparação de algoritmos de *ensemble* (bagging e boosting) na classificação de pré-diabetes e diabetes a partir de indicadores de saúde autorrelatados, usando o BRFSS 2015 do CDC.
 
 ## Objetivo
 
-Verificar se métodos de ensemble superam modelos simples em um problema real com classes desbalanceadas, e comparar as duas estratégias sob as mesmas condições de dados, de tratamento do desbalanceamento e de avaliação, considerando também o custo computacional.
+Verificar se métodos de ensemble superam modelos simples em um problema real com classes desbalanceadas, e comparar as duas estratégias sob as mesmas condições de dados.
 
 ## Dados
 
@@ -14,7 +12,7 @@ Verificar se métodos de ensemble superam modelos simples em um problema real co
 - **Arquivo usado:** `diabetes_binary_health_indicators_BRFSS2015.csv` (versão binária **desbalanceada**).
 - **Tamanho original:** 253.680 respostas, 21 atributos e o alvo `Diabetes_binary` (0 = sem diabetes; 1 = pré-diabetes ou diabetes).
 - **Pré-processamento:** remoção de 24.206 linhas duplicadas antes da divisão (restam 229.474 linhas, com 15,3% de casos positivos) e padronização dos 7 atributos não binários apenas na regressão logística, dentro de um `Pipeline`.
-- **Divisão:** 70% treino e 30% teste, estratificada, `random_state=42`.
+- **Divisão:** 70% treino e 30% teste.
 
 ## Modelos avaliados
 
