@@ -24,7 +24,7 @@ Verificar se métodos de ensemble superam modelos simples em um problema real co
 | *Bagging* | `BaggingClassifier` (árvores), `RandomForestClassifier`, `ExtraTreesClassifier` |
 | *Boosting* | `AdaBoostClassifier`, `XGBClassifier`, `LGBMClassifier` |
 
-O desbalanceamento é tratado com ponderação de classes (`class_weight` e `scale_pos_weight`), sem reamostragem. Não houve ajuste de hiperparâmetros.
+<!-- O desbalanceamento é tratado com ponderação de classes (`class_weight` e `scale_pos_weight`), sem reamostragem. Não houve ajuste de hiperparâmetros. -->
 
 ## Avaliação
 
@@ -32,7 +32,7 @@ O desbalanceamento é tratado com ponderação de classes (`class_weight` e `sca
 - Validação cruzada estratificada (3 partições) sobre o treino, para seis modelos.
 - Importância dos atributos (Random Forest, Extra Trees, XGBoost e LightGBM), matrizes de confusão e curvas ROC e precisão-recall.
 
-## Principais resultados
+<!-- ## Principais resultados
 
 Conjunto de teste, ordenado por AUC-PR:
 
@@ -66,5 +66,5 @@ pip install pandas numpy scikit-learn xgboost lightgbm matplotlib jupyter
 jupyter notebook diabetes_predictor.ipynb
 ```
 
-No uso local, remova as células de `google.colab` e `drive.mount` e aponte `pd.read_csv` para `data/diabetes_binary_health_indicators_BRFSS2015.csv`. A célula de validação cruzada e o treino dos modelos de bagging são as etapas mais demoradas.
+No uso local, remova as células de `google.colab` e `drive.mount` e aponte `pd.read_csv` para `data/diabetes_binary_health_indicators_BRFSS2015.csv`. A célula de validação cruzada e o treino dos modelos de bagging são as etapas mais demoradas. -->
 
